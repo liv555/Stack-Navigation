@@ -32,7 +32,7 @@ export default function Principal() {
       />
 
       <Text style={estilosPrincipal.rodape}>
-        Emilly Pires - 2026
+        Livia Ferreira - 2026
       </Text>
 
     </View>
